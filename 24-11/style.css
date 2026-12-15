@@ -1,0 +1,261 @@
+body{
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgba(96, 230, 39, 0.4);
+    color: #222222;
+    
+}
+header{
+    background-color:#9BD184;
+    padding: 1px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+.frog{
+    justify-content: center;
+    text-align: center;
+    background-color: #8AB876;
+    max-width: 400px;
+    min-width: none;
+    max-height: 900px;
+    margin: auto;
+    margin-top: 30px;
+    padding: 40px;
+}
+
+.logo{
+border-radius: 500px;
+margin: auto;
+width: 200px;
+height: 200px;
+background-color: green;
+
+}
+
+.hole{
+    margin-top: 100px;
+}
+
+footer{
+    background-color: #9BD184;
+    max-height: 500px;
+    min-width: none;
+    min-height: none;
+    text-align: center;
+    margin-bottom: none;
+    margin-top: 40px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+#egg{
+    background-color: #335027;
+    align-items: center;
+    padding: 20px;
+    max-height: 500px;
+    max-width: 500px;
+    min-width: none;
+    min-height: none;
+    width: 500px;
+    box-shadow: 0px 3px #335033;
+    border-radius: 20px;
+
+}
+#egg:hover{
+    color: white;
+    box-shadow: 0px 3px 5px 5px;
+}
+
+#egg:focus{
+    box-shadow: 0px 3px 5px 5px black;
+}
+
+#ragh{
+
+max-width: 500px;
+min-width: none;
+width: 500px;
+padding: 20px;
+margin: none;
+
+}
+.w{
+font-size: 30px;
+}
+.AH{
+    max-width: 250px;
+    max-height: 250px;
+    background-color: #335033;
+    border-radius: 25px;
+}
+
+#triagle{
+    width: 10px;
+    height: 10px;
+    margin-left: 100px;
+    padding: 0px;
+    
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+
+a:hover{
+    text-decoration: dotted;
+    color: #147a2f;
+}
+
+.big{
+    max-width: 600px;
+    min-width: none;
+    height: 300px;
+}
+.sorces{
+    background-color: #335033;
+    text-align: center;
+    width: 90%;
+    justify-self: center;
+    padding: 3px;
+}
+
+.voltar{
+    background-color: #147a2f;
+    max-width: 225px;
+    min-width: none;
+    max-height: 225px;
+    min-height: none;
+    width: 50px;
+    height: 50px;
+    position: absolute; top: -0%; left: 0%;
+}
+
+.erg{
+    justify-content: center;
+    text-align: center;
+    background-color: #8AB876;
+    max-width: 100%;
+    min-width: none;
+    max-height: 1000px;
+    margin: auto;
+    margin-top: 30px;
+    padding: 40px;
+    justify-self: center;
+    width: 94%;
+}
+
+.right{
+    display: flex;
+    justify-content: center;
+    border-top-right-radius: 100px;
+    border-bottom-right-radius: 100px;
+    max-width: 800px;
+    min-width: none;
+    height: 100%;
+    width: 100%;
+}
+.leftt{
+    max-width: 400px;
+    min-width: none;
+    
+    justify-self: end;
+}
+
+.movement{
+    display:flex ;
+    justify-content: center;    
+}
+
+.rad{
+    max-width: 500px;
+    min-width: none;
+    width: 200px;
+    height: 50px;
+    background-color: #8AB876;
+    margin-right: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.rad2{
+    max-width: 500px;
+    min-width: none;
+    width: 200px;
+    height: 50px;
+    background-color: #8AB876;
+    margin-left: 1px;
+}
+
+.arrow1{
+    border-top: 15px solid #8AB876;
+    border-right: 25px solid black;
+    border-bottom: 15px solid #8AB876;
+    margin: auto;
+    margin-right: 85px;
+}
+
+
+.arrow2{
+    border-top: 15px solid #8AB876;
+    border-left: 25px solid black;
+    border-bottom: 15px solid #8AB876;
+    margin: auto;
+    margin-left: 85px;
+}
+.DLA{
+    border-top: 15px solid #53863D;
+    border-right: 25px solid black;
+    border-bottom: 15px solid #53863D;
+    margin: auto;
+    margin-right: 85px;
+}
+
+.DRA{
+    border-top: 15px solid #53863D;
+    border-left: 25px solid black;
+    border-bottom: 15px solid #53863D;
+    margin: auto;
+    margin-left: 85px;
+    
+}
+
+
+/* border-top: 50px solid rgba(96, 230, 39, 0.4);
+border-left: 75px solid red;
+border-bottom: 50px solid rgba(96, 230, 39, 0.4);}
+ rektagle
+ width: 100px;
+height: 50px;                         
+background: red; 
+position: absolute; 
+margin-top:25px;*/
+
+
+.center{
+    margin: auto;
+    text-align: center;
+    padding: 5px;
+    background-color: #335033;
+    max-width: 600px;
+    min-width: none;
+}
+
+.dark{
+    background-color: rgba(30, 59, 18, 0.82)
+}
+
+.Dhead{
+    background-color:#1e3b12
+}
+
+
+.Dtext{
+    background-color: #53863D;
+}
+/*to do:
+pick font
+add more style
+and add the dark mode
