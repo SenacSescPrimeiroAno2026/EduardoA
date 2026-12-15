@@ -41,6 +41,16 @@ margin: 0;
     width: 100%;
 }
 
+#test{
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
 .h1{
 color: royalblue;
 }
@@ -55,8 +65,25 @@ background-color: #1a1b16;
 border-collapse: collapse;
 }
 
-a{
-    color: black;
+
+.rankd{
+    color: #CEFF7F;
+    
+}
+.rankc{
+color: #FFE87F;
+}
+.rankb{
+color: #FFC87F;
+}
+.ranka{
+color: #FFAC7F;
+}
+.ranks{
+    color: #FF7F7F;
+}
+.rankf{
+    color: #E17FFF
 }
 
 a:hover{
@@ -64,32 +91,47 @@ color: white;}
 
 .S{
     background-color: #ff7f7f;
+    height: 50px;
 }
 
 .A{
     background-color: #ffbf7f;
+    height: 50px;
 }
 
 .B{
     background-color: #ffdf7f;
+    height: 50px;
 }
 
 .C{
     background-color: #ffff7f;
+    height: 50px;
 }
 
 .D{
     background-color: #bfff7f;
+    height: 50px;
 }
 
 .F{
     background-color: #ff7fff;
+    width: 50px;
+    height: 50px;
 }
 
 .tierlist{
     display:flex;
     justify-content: center;
 }
+table,td,tr,th{
+    border: 2px solid black;
+border-collapse: collapse;
+min-width: 50px;
+margin: auto;
+}
+
+
 
 img{
     max-width: 500px;
